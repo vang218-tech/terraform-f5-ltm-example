@@ -27,8 +27,6 @@ resource "bigip_ltm_monitor" "app_http" {
   send     = "GET /health \r\n"
 }
 
-<<<<<<< HEAD
-=======
 # Pool for backend app servers
 
 resource "bigip_ltm_pool" "app_pool" {
